@@ -29,7 +29,7 @@ To write and execute an Assembly language program for finding the square of a gi
 ```
 
 ## OUTPUT
-<img width="1063" height="557" alt="Screenshot 2026-12-04 103104" src="https://github.com/user-attachments/assets/a6dbabc0-a462-4b75-9c66-d7c1132a426e" />
+![Uploading Screenshot 2026-12-04 103104.png…]()
 
 
 ## RESULT
